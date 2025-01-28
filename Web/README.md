@@ -1,4 +1,6 @@
-# My web
+<<<<<<< HEAD
+# Autonomous vehicles
+
 
 
 
@@ -15,14 +17,22 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/marta.dasovic/my-web.git
+<<<<<<< HEAD
+git remote add origin https://gitlab.com/marta.dasovic/autonomous-vehicles.git
+=======
+git remote add origin https://gitlab.com/marta.dasovic/autonomna-vozila.git
+>>>>>>> 3d0cb91369f20280c3a857ec737c2fcbd0cd1011
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-- [ ] [Set up project integrations](https://gitlab.com/marta.dasovic/my-web/-/settings/integrations)
+<<<<<<< HEAD
+- [ ] [Set up project integrations](https://gitlab.com/marta.dasovic/autonomous-vehicles/-/settings/integrations)
+=======
+- [ ] [Set up project integrations](https://gitlab.com/marta.dasovic/autonomna-vozila/-/settings/integrations)
+>>>>>>> 3d0cb91369f20280c3a857ec737c2fcbd0cd1011
 
 ## Collaborate with your team
 

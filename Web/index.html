@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!--za ukljucivanje font awsoma da od tamo mogu ikone uzimati-->
+    <title>Autonomous vehicles</title>
+</head>
+<body>
+
+    <div class="navigation">
+        <img class="logo_image" src="images/drivex_logo.png" width="180" height="60" alt="DriveX_logo">
+        <a href="index.html">Home</a> 
+        <a href="brands.html">Brands</a>
+        <a href="converter.html">Converter</a>
+        <a href="about.html">About us</a>
+    </div>
+
+        <div class="container">
+            <img class="title_image" src="images/car.jpg" width="1000"   alt="autonomous_car">
+            <h1>Discover the technology that is changing the way we drive</h1>
+            <h2>What are autonomous vehicles?</h2>
+            <p>Autonomous vehicles (AVs), also known as self-driving vehicles or driverless cars, are vehicles that are capable of sensing their
+            environment and operating without human intervention. These vehicles use a combination of technologies, such as: sensors, artificial Intelligence (AI), machine learning, GPS and high-definition mapping systems.
+            Autonomous vehicles first appeared as experimental concepts in the 1920s and 1930s. They became more practical and popular with advancements in technology during the 2010s, led by companies like Google and Tesla. Today, they are increasingly being tested and deployed in urban environments, despite ongoing challenges.
+            </p>
+
+            <h2>Levels of Vehicle Autonomy</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Human Involvement</th>
+                    </tr>
+                </thead>
+                
+                <tr>
+                    <th>Level 0</th>
+                    <th>No Automation</th>
+                    <th>The human driver performs all driving tasks.</th>
+                    <th>Fully dependent on the driver.</th>
+                </tr>
+
+                <tr>
+                    <th>Level 1</th>
+                    <th>Driver Assistance</th>
+                    <th>System assists with steering or acceleration (e.g., adaptive cruise control).</th>
+                    <th>Driver must remain engaged.</th>
+                </tr>
+
+                <tr>
+                    <th>Level 2</th>
+                    <th>Partial Automation</th>
+                    <th>Vehicle controls steering and acceleration (e.g., Tesla Autopilot).</th>
+                    <th>Driver monitors and intervenes as needed.</th>
+                </tr>
+
+                <tr>
+                    <th>Level 3</th>
+                    <th>Conditional Automation</th>
+                    <th>Drives under specific conditions; driver intervenes on request.</th>
+                    <th>Driver ready to intervene.</th>
+                </tr>
+
+                <tr>
+                    <th>Level 4</th>
+                    <th>High Automation</th>
+                    <th>Fully autonomous in specific conditions.</th>
+                    <th>No intervention in defined areas.</th>
+                </tr>
+
+                <tr>
+                    <th>Level 5</th>
+                    <th>Full Automation</th>
+                    <th>Fully autonomous in all conditions.</th>
+                    <th>No driver required.</th>
+                </tr>
+
+            </table>
+
+
+            <h3>The top three autonomous vehicles in 2024</h3>
+            <div class="cars">
+                <div class="items">
+                    <a href=# onclick="navigateTesla()">
+                    <img src="images/tesla_s.jpg" height=170 alt="Tesla_model_s">
+                    <div class="item">Tesla Model S</div>
+                    </a>
+                </div>
+
+                <div class="items">
+                    <a href=# onclick="navigateMercedes()">
+                    <img src="images/mercedes.jpg"  height=170 alt="Mercedes">
+                    <div class="item">Mercedes-Benz EQS</div>
+                    </a>
+                </div>
+                
+                <div class="items">
+                    <a href=# onclick="navigateWaymo()">
+                        <img src="images/waymo.jpg" height=170 alt="Mercedes">
+                        <div class="item">Waymo taxi</div>
+                    </a>
+                </div>
+            </div>
+    
+        </div>
+
+        <div class="footer">
+
+            <ul class="icons">
+                <li>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a> 
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a> 
+                </li>
+            </ul>
+
+            <ul class="menu">
+                <li>
+                    <a href="about.html"><i class="fa-solid fa-circle-info"></i></a>About us
+                </li>
+                <li>
+                    <i class="fa-solid fa-phone"></i> +385 99 403 5769
+                </li>
+                <li>
+                    <i class="fa-solid fa-envelope"></i>  driveX@gmail.com
+                </li>
+            </ul>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

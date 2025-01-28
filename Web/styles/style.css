@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgb(41,41,41);
+    color:rgba(255, 255, 255, 0.664);
+    font-family: 'Aptos', sans-serif;
+}
+
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    padding: 5px;
+}
+
+.logo_image{
+    margin-right: auto;
+    padding: 7px;
+}
+
+.navigation a{
+    margin-right: 70px;
+    margin-top: 30px;
+    text-decoration: none;
+    color: white;
+    opacity: 0.5;
+}
+
+.navigation a:hover{
+    text-transform: uppercase; 
+    cursor: pointer; 
+}
+
+.container {
+    width: 85%; 
+    height: auto; 
+    margin: auto; 
+    padding: 20px; 
+    border: 11px solid #313131;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.title_image{
+    justify-self: center;
+    align-self: center;
+    margin-top: 55px;
+    margin-bottom: 50px;
+}
+
+.title_image:hover{
+    transform: scale(1.1);
+    cursor: pointer; 
+    transition: 0.5s ease-in-out;
+}
+
+h1 {
+    font-style: italic;
+    font-weight: 100;
+    margin-bottom: 60px;
+    justify-self: center;
+    align-self: center;
+}
+
+
+h2,h3{
+    margin-top: 50px;
+    margin-bottom: 40px;
+    font-style: italic;
+    font-weight: 100;
+    padding-left: 40px;
+}
+
+p{
+    padding-left: 40px;
+    margin-bottom: 20px;
+    font-weight: 100;
+}
+
+table {
+    margin: 20px;
+    margin-left: 40px;
+}
+
+table thead tr{
+    text-align: left;
+    background-color: rgb(71, 70, 70);
+    border-radius: 5px 5px 0 0;
+}
+
+table tr {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #ddd; 
+}
+
+table tr:nth-of-type(even){
+    background-color:  rgb(46, 44, 44);
+}
+
+table tr:last-of-type{
+    border-bottom: 3px solid rgb(59, 57, 57);
+}
+
+table tr th {
+    padding-left: 4px;
+    padding-right: 8px;
+    font-weight: 100;
+    text-align: left;
+    flex: 1; /* svaki red zauzima isto mjesta*/
+}
+
+.cars{
+    margin-top: 40px;
+    gap: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.items img{
+    border-radius: 20px;
+}
+.items img:hover{
+    transition:0.5s ease-in-out;
+    filter:blur(1.1px);
+    transform: scale(1.1);
+    cursor: pointer; 
+}
+
+.items{
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+
+.item {
+    position: absolute;
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5); 
+    padding: 5px 10px; 
+    border-radius: 5px; 
+    opacity: 0;
+}
+
+.items:hover .item{
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(31, 30, 30);
+    margin-top: 25px;
+}
+
+.footer .icons li,.footer .menu li{
+    list-style-type: none;
+    margin-top: 25px;
+    margin-right: 40px;
+}
+
+.footer .icons li a, .footer .menu li a{   
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;
+}
+.footer .menu{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 25px;   
+}   

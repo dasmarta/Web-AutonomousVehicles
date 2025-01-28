@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style_converter.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Converter</title>
+</head>
+<body>
+    <div class="navigation">
+        <div class="logo_image">
+            <img src="images/drivex_logo.png" width="180" height="60" alt="DriveX_logo">
+        </div>
+        <a href="index.html">Home</a> 
+        <a href="brands.html">Brands</a>
+        <a href="converter.html">Converter</a>
+        <a href="about.html">About us</a>
+    </div>
+
+    <div class="container">
+        <h1>Currency calculator</h1>
+
+        <div class="options">
+            <label for="from_currency">From:</label>
+            <select id="from_currency"></select>
+
+            <div class="icon" id="switch_icon" onclick="switchCurrency()"><i class="fas fa-exchange-alt"></i></div>
+
+            <label for="to_currency">To:</label>
+            <select id="to_currency"> </select>
+        </div>
+
+        <div class="value">
+            <label>Enter car price:</label>
+            <input type="number" id="start_value" placeholder="Enter price">
+        </div>
+
+        <div class="click"> <button onclick="convert()" id="convert"> Convert </button></div>
+
+        <div class="result" id="result"></div>
+
+    </div>
+
+    <div class="footer">
+
+        <ul class="icons">
+            <li>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a> 
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a> 
+            </li>
+        </ul>
+
+        <ul class="menu">
+            <li>
+                <a href="about.html"><i class="fa-solid fa-circle-info"></i></a>About us
+            </li>
+            <li>
+                <i class="fa-solid fa-phone"></i> +385 99 403 5769
+            </li>
+            <li>
+                <i class="fa-solid fa-envelope"></i> driveX@gmail.com
+            </li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
