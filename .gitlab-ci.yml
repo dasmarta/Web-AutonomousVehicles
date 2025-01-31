@@ -1,6 +1,6 @@
 pages:
   stage: deploy
-  script:
+  script: 
     - cp -r Web/* public
   artifacts:
     paths:
