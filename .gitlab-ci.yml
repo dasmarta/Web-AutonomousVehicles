@@ -1,6 +1,7 @@
 pages:
   stage: deploy
   script: 
+    - mkdir -p public
     - cp -r Web/* public
   artifacts:
     paths:
